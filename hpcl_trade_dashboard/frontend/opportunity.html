@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Opportunity Insights</title>
+
+  <link rel="stylesheet" href="css/opportunity.css">
+</head>
+<body>
+
+  <h1 class="page-title">Opportunity Insights</h1>
+  <p class="subtitle">
+    Dynamic heatmap-based opportunity scoring across products
+  </p>
+
+  <!-- 🔍 FILTER BAR -->
+  <div class="filter-bar">
+    <select id="productFilter">
+      <option value="">All Products</option>
+    </select>
+
+    <select id="tradeFilter">
+      <option value="">All Trade Types</option>
+      <option value="IMPORT">Import</option>
+      <option value="EXPORT">Export</option>
+    </select>
+  </div>
+
+  <!-- 📊 HEATMAP TABLE -->
+  <div class="table-card">
+    <table id="heatmapTable">
+      <thead>
+        <tr>
+          <th>Product</th>
+          <th>Trade Type</th>
+          <th>Growth %</th>
+          <th>Avg Unit Cost</th>
+          <th>Opportunity Score</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+
+  <div class="back">
+    <a href="home.html">← Back to Home</a>
+  </div>
+
+  <script src="js/opportunity.js"></script>
+</body>
+</html>

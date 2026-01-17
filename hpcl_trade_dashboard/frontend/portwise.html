@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Port-wise Trade Analysis</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<h1 class="page-title">Port-wise Trade Analysis</h1>
+<p class="subtitle">Analyze imports & exports across major ports</p>
+
+<div class="layout">
+
+  <div class="card">
+    <h3>Port</h3>
+    <select id="portSelect"></select>
+
+    <h3>Product</h3>
+    <select id="productSelect"></select>
+  </div>
+
+  <div class="card">
+
+    <div class="controls">
+      <select id="tradeType">
+        <option value="IMPORT">Import</option>
+        <option value="EXPORT">Export</option>
+      </select>
+
+      <select id="metric">
+        <option value="quantity">Quantity</option>
+        <option value="value">Value (₹ Cr)</option>
+      </select>
+
+      <button id="analyzeBtn">Analyze</button>
+    </div>
+
+    <div class="charts">
+
+      <div class="chart-box">
+        <h4>Year-wise Trend</h4>
+        <div class="chart-container">
+          <canvas id="barChart"></canvas>
+        </div>
+      </div>
+
+      <div class="chart-box">
+        <h4>Share Distribution</h4>
+        <div class="chart-container">
+          <canvas id="donutChart"></canvas>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<script src="js/portwise.js"></script>
+</body>
+</html>

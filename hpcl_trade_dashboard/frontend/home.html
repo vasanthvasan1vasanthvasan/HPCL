@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>HPCL Power Lab 2.0</title>
+  <link rel="stylesheet" href="css/home.css" />
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="brand">
+    <img src="assets/hp-logo.png" alt="HP Logo">
+    <span>HPCL Power Lab 2.0</span>
+  </div>
+
+  <div class="top-actions">
+    <button id="themeToggle" class="icon-btn">🌙</button>
+    <button class="btn-primary" onclick="location.href='index.html'">
+      Open Dashboard
+    </button>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>HPCL Port-wise Import & Export Dashboard</h1>
+  <p>
+    Enterprise-grade analytics for port-wise trade volumes, product trends,
+    cost benchmarking, and opportunity insights.
+  </p>
+
+  <div class="hero-buttons">
+    <button onclick="location.href='index.html'">View Product Dashboard</button>
+    <button class="outline" onclick="location.href='portwise.html'">View Port Dashboard</button>
+  </div>
+</section>
+
+<!-- STATS (ROW WISE) -->
+<section class="stats">
+  <div class="stat-box">
+    <h2 class="counter" data-target="5">0</h2>
+    <p>Ports</p>
+  </div>
+
+  <div class="stat-box">
+    <h2 class="counter" data-target="8" data-plus="true">0</h2>
+    <p>Products</p>
+  </div>
+
+  <div class="stat-box">
+    <h2 class="counter" data-target="7">0</h2>
+    <p>Years</p>
+  </div>
+
+  <div class="stat-box">
+    <h2 class="counter" data-target="100">0</h2>
+    <p>Scalable</p>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="features">
+  <div class="feature-card" onclick="location.href='portwise.html'">
+    <h3>📊 Port-wise Comparison</h3>
+    <p>Compare imports vs exports by year and product mix.</p>
+  </div>
+
+  <div class="feature-card" onclick="location.href='index.html'">
+    <h3>📈 Trend Analysis</h3>
+    <p>Track rising and declining product categories over time.</p>
+  </div>
+
+  <div class="feature-card" onclick="location.href='cost.html'">
+    <h3>💰 Cost Benchmarking</h3>
+    <p>Material, freight, duties and estimated landed cost.</p>
+  </div>
+
+  <div class="feature-card" onclick="location.href='opportunity.html'">
+    <h3>💡 Opportunity Insights</h3>
+    <p>Auto-generated insights for sourcing and profitability.</p>
+  </div>
+</section>
+
+<script src="js/home.js"></script>
+</body>
+</html>

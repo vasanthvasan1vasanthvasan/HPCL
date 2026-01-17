@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cost Benchmarking</title>
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<h1 class="page-title">Cost Benchmarking</h1>
+<p class="subtitle">
+  Compare material, freight and duty costs to support profitability and sourcing decisions
+</p>
+
+<div class="layout">
+
+  <!-- LEFT PANEL -->
+  <div class="card">
+    <h3>Selection</h3>
+
+    <label>Port</label>
+    <select id="portSelect"></select>
+
+    <label>Product</label>
+    <select id="productSelect"></select>
+
+    <label>Trade Type</label>
+    <select id="tradeType">
+      <option value="IMPORT">Import</option>
+      <option value="EXPORT">Export</option>
+    </select>
+
+    <button id="analyzeBtn">Analyze</button>
+  </div>
+
+  <!-- RIGHT PANEL -->
+  <div class="card main-panel">
+
+    <div class="charts">
+      <div class="chart-box">
+        <h4>Cost Breakdown (₹ Crore)</h4>
+        <canvas id="barChart"></canvas>
+      </div>
+
+      <div class="chart-box">
+        <h4>Cost Share</h4>
+        <canvas id="donutChart"></canvas>
+      </div>
+    </div>
+
+    <div class="chart-box" style="margin-top:20px">
+      <h4>Total Cost Comparison Across Ports</h4>
+      <canvas id="lineChart"></canvas>
+    </div>
+
+    <div class="recommendation" id="recommendationBox"></div>
+
+  </div>
+</div>
+
+<script src="js/cost.js"></script>
+</body>
+</html>
